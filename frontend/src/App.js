@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import Header from './components/Header/Header';
 import Footer from './components/Footer/Footer';
 import Hero from './components/Hero/Hero';
@@ -10,11 +10,6 @@ import Contact from './components/Contact/Contact';
 import './App.css';
 
 function App() {
-  const [portfolioData, setPortfolioData] = useState(null);
-  const [projects, setProjects] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(null);
-
   return (
     <div className="App">
       <Header />
