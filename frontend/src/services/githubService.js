@@ -111,4 +111,6 @@ class GitHubService {
   }
 }
 
-export default new GitHubService();
+const githubService = new GitHubService();
+
+export default githubService;
